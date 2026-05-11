@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Kirill's Vault/Характер и личные качества/Рабочая продуктивность.md",
+                "file": "Kirill's Vault/(act)Саморегуляция психики/как справляться с эмоциями каждый день.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Рабочая продуктивность"
+              "title": "как справляться с эмоциями каждый день"
             }
           }
         ]
@@ -182,12 +182,16 @@
   },
   "active": "9b41d3f15d8d6abc",
   "lastOpenFiles": [
-    "Kirill's Vault/Hardware/Матрицы экрана.md",
-    "Kirill's Vault/OS/Драйвера в Windows.md",
-    "Kirill's Vault/Hardware/Видеокарты(1).md",
-    "Kirill's Vault/OS",
+    "Kirill's Vault/(pas)Характер и личные качества/Рабочая продуктивность.md",
+    "Kirill's Vault/(act)Саморегуляция психики/как справляться с эмоциями каждый день.md",
+    "Kirill's Vault/(act)Саморегуляция психики",
+    "Без названия",
+    "Kirill's Vault/(pas)Hardware/Матрицы экрана.md",
+    "Kirill's Vault/(pas)OS/Драйвера в Windows.md",
+    "Kirill's Vault/(pas)Hardware/Видеокарты(1).md",
+    "Kirill's Vault/(pas)OS",
     "Untitled",
-    "Kirill's Vault/Hardware/Процессоры(2)(ДЕТАЛИ).md",
-    "Kirill's Vault/Hardware/Процессоры(1).md"
+    "Kirill's Vault/(pas)Hardware/Процессоры(2)(ДЕТАЛИ).md",
+    "Kirill's Vault/(pas)Hardware/Процессоры(1).md"
   ]
 }
